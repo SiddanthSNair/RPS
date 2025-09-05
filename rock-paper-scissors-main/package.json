@@ -1,0 +1,12 @@
+{
+  "name": "rock-paper-scissors-main",
+  "version": "1.0.0",
+  "description": "A simple **Rock Paper Scissors** game implemented in Java.   Play against the computer with randomized choices, and see who wins each round!",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
